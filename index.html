@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iyin.studio — Product Design</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+.hero {
+  padding: 5.5rem 2.5rem 4.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.hero-eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--grey);
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  margin-bottom: 1.625rem;
+}
+.hero-title {
+  font-size: clamp(2.75rem, 6.5vw, 4.75rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  color: var(--text-primary);
+  margin-bottom: 1.875rem;
+  max-width: 800px;
+}
+.hero-title em { font-style: normal; color: var(--grey); }
+.hero-sub {
+  font-size: 1.0625rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 480px;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.hero-stat { display: flex; flex-direction: column; gap: 4px; }
+.hero-stat-num { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.03em; color: var(--blue); }
+.hero-stat-label { font-size: 0.6875rem; font-weight: 500; color: var(--grey); letter-spacing: 0.07em; text-transform: uppercase; }
+.hero-divider { width: 1px; height: 2.5rem; background: var(--grey-light); }
+
+/* About */
+.about-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.about-image-cell { background: var(--surface); position: relative; overflow: hidden; min-height: 360px; }
+.about-image-cell img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+.about-image-placeholder {
+  width: 100%; height: 100%; min-height: 360px;
+  background: var(--navy);
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end;
+  padding: 1.5rem; position: relative; overflow: hidden;
+}
+.about-image-placeholder svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.about-image-caption { font-size: 0.5625rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.35); position: relative; z-index: 1; }
+.about-cells { display: flex; flex-direction: column; gap: 1px; background: var(--border); }
+.about-cell { background: var(--surface); padding: 1.875rem 1.75rem; flex: 1; }
+.about-cell-label { font-size: 0.6875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--grey); margin-bottom: 0.625rem; }
+.about-cell-value { font-size: 1rem; font-weight: 700; letter-spacing: -0.02em; color: var(--text-primary); line-height: 1.3; margin-bottom: 0.375rem; }
+.about-cell-sub { font-size: 0.8125rem; font-weight: 400; color: var(--text-secondary); line-height: 1.6; }
+.about-cells-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); flex: 1; }
+.about-cells-inner .about-cell { flex: initial; }
+
+/* Skills */
+.skills-section { padding: 0 2.5rem 4rem; }
+.skills-grid { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.25rem; }
+.skill-chip { font-size: 0.8125rem; font-weight: 500; background: var(--surface); color: var(--text-primary); border: 1px solid var(--border-strong); padding: 0.45rem 0.9rem; border-radius: 100px; }
+
+/* Contact */
+.contact-section {
+  margin: 0 2.5rem 4rem;
+  background: var(--navy);
+  border-radius: 16px;
+  padding: 3.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+.contact-heading { font-size: 2rem; font-weight: 700; letter-spacing: -0.035em; color: #fff; line-height: 1.1; }
+.contact-sub { font-size: 0.875rem; font-weight: 400; color: rgba(255,255,255,0.45); margin-top: 0.625rem; line-height: 1.6; }
+.contact-btn {
+  flex-shrink: 0;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.875rem; font-weight: 600;
+  background: var(--blue); color: #fff;
+  border: none; padding: 0.875rem 1.75rem;
+  border-radius: 100px; cursor: pointer;
+  transition: opacity 0.18s;
+  white-space: nowrap; text-decoration: none;
+  display: inline-block; letter-spacing: -0.01em;
+}
+.contact-btn:hover { opacity: 0.85; }
+
+@media (max-width: 768px) {
+  .hero { padding: 2.75rem 1.25rem 2rem; border-bottom: 1px solid var(--border); }
+  .hero-title { font-size: 2.125rem; }
+  .hero-sub { font-size: 0.9375rem; max-width: 100%; }
+  .hero-meta { gap: 1.5rem; margin-top: 2rem; padding-top: 1.5rem; }
+  .hero-stat-num { font-size: 1.25rem; }
+  .projects-grid { grid-template-columns: 1fr; border-radius: 12px; }
+  .project-card.featured { grid-column: 1; }
+  .project-card.featured .project-thumb { aspect-ratio: 16/9; }
+  .project-card.featured .project-name { font-size: 1.0625rem; }
+  .sub-grid-mobile { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1px; background: var(--border); }
+  .sub-grid-mobile .project-body { padding: 0.875rem 1rem 1.125rem; }
+  .sub-grid-mobile .project-name { font-size: 0.875rem; }
+  .sub-grid-mobile .project-desc { font-size: 0.75rem; }
+  .sub-grid-mobile .tag { font-size: 0.5625rem; padding: 0.15rem 0.45rem; }
+  .sub-grid-mobile .project-arrow { width: 1.625rem; height: 1.625rem; font-size: 0.75rem; margin-top: 0.75rem; }
+  .about-wrap { grid-template-columns: 1fr; border-radius: 12px; }
+  .about-image-cell { min-height: 260px; }
+  .about-image-placeholder { min-height: 260px; }
+  .about-cells-inner { grid-template-columns: 1fr 1fr; }
+  .about-cell { padding: 1.25rem 1.125rem; }
+  .skills-section { padding: 0 1.25rem 2.5rem; }
+  .skill-chip { font-size: 0.75rem; padding: 0.375rem 0.75rem; }
+  .contact-section { margin: 0 1.25rem 2.5rem; padding: 2rem 1.5rem; flex-direction: column; align-items: flex-start; gap: 1.5rem; border-radius: 12px; background: var(--navy); }
+  .contact-heading { font-size: 1.625rem; }
+  .contact-btn { width: 100%; text-align: center; }
+}
+@media (max-width: 440px) {
+  .hero-title { font-size: 1.875rem; }
+  .about-cells-inner { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Iyin.studio</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact" class="nav-cta">Let's talk ↗</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<section class="hero">
+  <p class="hero-eyebrow">Product Design · UI/UX</p>
+  <h1 class="hero-title">Designing digital<br>experiences <em>that connect.</em></h1>
+  <p class="hero-sub">I design websites, apps, and software tools that feel intuitive, look intentional, and solve real problems.</p>
+  <div class="hero-meta">
+    <div class="hero-stat"><span class="hero-stat-num">4</span><span class="hero-stat-label">Products</span></div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat"><span class="hero-stat-num">5+</span><span class="hero-stat-label">Clients</span></div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat"><span class="hero-stat-num">3 yrs</span><span class="hero-stat-label">Experience</span></div>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="section-header">
+    <span class="section-label">Selected work</span>
+    <span class="section-count">01 — 04</span>
+  </div>
+  <div class="projects-grid">
+
+    <a href="case-xtractr.html" class="project-card featured">
+      <div class="project-thumb">
+        <div class="thumb-fill thumb-1">
+          <svg class="thumb-art" viewBox="0 0 900 386" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="720" cy="60" r="260" fill="white" opacity="0.04"/>
+            <circle cx="820" cy="350" r="180" fill="white" opacity="0.05"/>
+            <circle cx="120" cy="300" r="140" fill="white" opacity="0.03"/>
+            <rect x="60" y="120" width="200" height="3" fill="white" opacity="0.1" rx="2"/>
+            <rect x="60" y="136" width="140" height="3" fill="white" opacity="0.07" rx="2"/>
+            <rect x="60" y="152" width="170" height="3" fill="white" opacity="0.05" rx="2"/>
+            <rect x="350" y="80" width="360" height="220" rx="12" fill="white" opacity="0.05"/>
+            <rect x="370" y="100" width="160" height="90" rx="8" fill="white" opacity="0.06"/>
+            <rect x="546" y="100" width="148" height="90" rx="8" fill="white" opacity="0.04"/>
+            <rect x="370" y="206" width="324" height="78" rx="8" fill="white" opacity="0.04"/>
+          </svg>
+          <span class="thumb-label">Xtractr — Web App</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta-row">
+          <div class="project-tags"><span class="tag">Web App</span><span class="tag">UI Design</span><span class="tag">Frontend</span></div>
+          <span class="project-year">2025</span>
+        </div>
+        <h2 class="project-name">Xtractr — Video to MP3 Converter</h2>
+        <p class="project-desc">A browser-based audio extraction tool. No account, no server upload — files stay on your device. Dark minimal aesthetic with precise output controls.</p>
+        <span class="project-arrow">↗</span>
+      </div>
+    </a>
+
+    <a href="case-studydaily.html" class="project-card" id="card2">
+      <div class="project-thumb">
+        <div class="thumb-fill thumb-3">
+          <svg class="thumb-art" viewBox="0 0 440 247" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="380" cy="30" r="160" fill="#0F1A38" opacity="0.08"/>
+            <circle cx="60" cy="220" r="110" fill="#0F1A38" opacity="0.05"/>
+            <rect x="120" y="60" width="200" height="130" rx="12" fill="#0F1A38" opacity="0.06"/>
+            <rect x="144" y="84" width="100" height="8" rx="3" fill="#0F1A38" opacity="0.1"/>
+            <rect x="144" y="98" width="76" height="8" rx="3" fill="#0F1A38" opacity="0.07"/>
+            <circle cx="300" cy="135" r="30" fill="#0F1A38" opacity="0.09"/>
+          </svg>
+          <span class="thumb-label">Study Daily — Mobile App</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta-row">
+          <div class="project-tags"><span class="tag">Mobile App</span><span class="tag">UI/UX</span></div>
+          <span class="project-year">2024</span>
+        </div>
+        <h2 class="project-name">Study Daily — Student Planner App</h2>
+        <p class="project-desc">A productivity app for students with Pomodoro timer, schedule planning, dark/light mode, and editable profile — built for daily study habits.</p>
+        <span class="project-arrow">↗</span>
+      </div>
+    </a>
+
+    <a href="case-julius.html" class="project-card" id="card3">
+      <div class="project-thumb">
+        <div class="thumb-fill thumb-2">
+          <svg class="thumb-art" viewBox="0 0 440 247" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="340" cy="50" r="180" fill="#1E2E10" opacity="0.08"/>
+            <circle cx="80" cy="200" r="120" fill="#1E2E10" opacity="0.05"/>
+            <rect x="60" y="70" width="180" height="24" rx="6" fill="#1E2E10" opacity="0.09"/>
+            <rect x="60" y="104" width="240" height="13" rx="4" fill="#1E2E10" opacity="0.06"/>
+            <rect x="60" y="155" width="88" height="30" rx="15" fill="#1E2E10" opacity="0.1"/>
+          </svg>
+          <span class="thumb-label">Julius to Canada</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta-row">
+          <div class="project-tags"><span class="tag">Website</span><span class="tag">Framer</span></div>
+          <span class="project-year">2024</span>
+        </div>
+        <h2 class="project-name">Julius to Canada — Immigration Website</h2>
+        <p class="project-desc">A trust-led web presence for a Canadian immigration consultancy — clear service pathways, social proof, and a frictionless consultation CTA.</p>
+        <span class="project-arrow">↗</span>
+      </div>
+    </a>
+
+    <a href="case-scklit.html" class="project-card" id="card4">
+      <div class="project-thumb">
+        <div class="thumb-fill thumb-4">
+          <svg class="thumb-art" viewBox="0 0 440 247" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="350" cy="200" r="150" fill="#38220A" opacity="0.07"/>
+            <circle cx="90" cy="60" r="100" fill="#38220A" opacity="0.05"/>
+            <rect x="80" y="80" width="70" height="70" rx="10" fill="#38220A" opacity="0.09"/>
+            <rect x="164" y="80" width="70" height="70" rx="10" fill="#38220A" opacity="0.06"/>
+            <rect x="248" y="80" width="70" height="70" rx="10" fill="#38220A" opacity="0.04"/>
+            <rect x="80" y="164" width="238" height="11" rx="4" fill="#38220A" opacity="0.09"/>
+          </svg>
+          <span class="thumb-label">Scklit — Image Tools</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta-row">
+          <div class="project-tags"><span class="tag">Web App</span><span class="tag">UI Design</span></div>
+          <span class="project-year">2025</span>
+        </div>
+        <h2 class="project-name">Scklit — Free Image Tools</h2>
+        <p class="project-desc">A browser-based image toolkit — background removal, AI upscaling, compression, and format conversion. No signup, no watermark, no limits.</p>
+        <span class="project-arrow">↗</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-header"><span class="section-label">About</span></div>
+  <div class="about-wrap">
+    <div class="about-image-cell">
+      <div class="about-image-placeholder">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="500" fill="#010C28"/>
+          <circle cx="320" cy="70" r="240" fill="white" opacity="0.025"/>
+          <circle cx="60" cy="420" r="170" fill="white" opacity="0.02"/>
+          <ellipse cx="200" cy="170" rx="75" ry="85" fill="white" opacity="0.055"/>
+          <path d="M72 500 Q72 310 200 290 Q328 310 328 500Z" fill="white" opacity="0.045"/>
+          <path d="M24 24 L24 42 M24 24 L42 24" stroke="white" stroke-width="1.5" opacity="0.18" fill="none" stroke-linecap="round"/>
+          <path d="M376 24 L376 42 M376 24 L358 24" stroke="white" stroke-width="1.5" opacity="0.18" fill="none" stroke-linecap="round"/>
+          <path d="M24 476 L24 458 M24 476 L42 476" stroke="white" stroke-width="1.5" opacity="0.18" fill="none" stroke-linecap="round"/>
+          <path d="M376 476 L376 458 M376 476 L358 476" stroke="white" stroke-width="1.5" opacity="0.18" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="about-image-caption">Your photo — replace with img src</span>
+      </div>
+    </div>
+    <div class="about-cells">
+      <div class="about-cell">
+        <p class="about-cell-label">Who I am</p>
+        <p class="about-cell-value">Designer & Engineer</p>
+        <p class="about-cell-sub">Graphic designer and Mechatronics Engineering student at FUNAAB, Abeokuta. I sit at the intersection of aesthetics and systems thinking.</p>
+      </div>
+      <div class="about-cells-inner">
+        <div class="about-cell">
+          <p class="about-cell-label">What I do</p>
+          <p class="about-cell-value">UI/UX · Web &<br>App Design</p>
+          <p class="about-cell-sub">End-to-end product design — from research and wireframes to polished, shipped interfaces.</p>
+        </div>
+        <div class="about-cell">
+          <p class="about-cell-label">Based in</p>
+          <p class="about-cell-value">Abeokuta,<br>Nigeria</p>
+          <p class="about-cell-sub">Working with clients across Nigeria, Canada, and beyond.</p>
+        </div>
+      </div>
+      <div class="about-cell">
+        <p class="about-cell-label">Currently</p>
+        <p class="about-cell-value">Open to freelance work</p>
+        <p class="about-cell-sub">Available for product design, UI/UX, and web design projects.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="skills-section" id="skills">
+  <div class="section-header"><span class="section-label">Capabilities</span></div>
+  <div class="skills-grid">
+    <span class="skill-chip">Product Design</span>
+    <span class="skill-chip">UI Design</span>
+    <span class="skill-chip">UX Research</span>
+    <span class="skill-chip">Web Design</span>
+    <span class="skill-chip">Mobile App UI</span>
+    <span class="skill-chip">Design Systems</span>
+    <span class="skill-chip">Prototyping</span>
+    <span class="skill-chip">Framer</span>
+    <span class="skill-chip">Figma</span>
+    <span class="skill-chip">Frontend Dev</span>
+    <span class="skill-chip">SEO Setup</span>
+  </div>
+</section>
+
+<div class="contact-section" id="contact">
+  <div>
+    <h2 class="contact-heading">Let's build<br>something great.</h2>
+    <p class="contact-sub">Open to freelance projects, collaborations, and design conversations.</p>
+  </div>
+  <a href="mailto:hello@iyin.studio" class="contact-btn">Start a project ↗</a>
+</div>
+
+<footer>
+  <p>© 2026 Iyinoluwa — Abeokuta, Nigeria</p>
+  <div class="footer-links">
+    <a href="#">Behance</a><a href="#">LinkedIn</a><a href="#">Twitter</a>
+  </div>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(l => l.addEventListener('click', () => navLinks.classList.remove('open')));
+
+function applyMobileGrid() {
+  const grid = document.querySelector('.projects-grid');
+  const isMobile = window.innerWidth <= 768;
+  const existing = document.getElementById('mobileSubGrid');
+  if (isMobile && !existing) {
+    const cards = ['card2','card3','card4'].map(id => document.getElementById(id)).filter(Boolean);
+    if (!cards.length) return;
+    const wrapper = document.createElement('div');
+    wrapper.id = 'mobileSubGrid';
+    wrapper.className = 'sub-grid-mobile';
+    cards[0].parentNode.insertBefore(wrapper, cards[0]);
+    cards.forEach(c => wrapper.appendChild(c));
+  } else if (!isMobile && existing) {
+    [...existing.children].forEach(c => grid.appendChild(c));
+    existing.remove();
+  }
+}
+applyMobileGrid();
+window.addEventListener('resize', applyMobileGrid);
+</script>
+</body>
+</html>

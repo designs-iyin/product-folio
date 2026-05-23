@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scklit Case Study — Iyin.studio</title>
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="case-shared.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Iyin.studio</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html#work" class="active">Work</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Let's talk ↗</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="cs-hero">
+  <a href="index.html" class="cs-back">← Back to work</a>
+  <p class="cs-eyebrow">Web App · UI Design · Image Tools</p>
+  <h1 class="cs-title">Scklit — Free Professional Image Tools</h1>
+  <p class="cs-sub">A browser-based image toolkit offering AI background removal, up to 4× upscaling, compression, and format conversion — all free, no signup, no watermark, no server uploads.</p>
+  <div class="cs-meta-bar">
+    <div class="cs-meta-item"><p class="cs-meta-label">Role</p><p class="cs-meta-value">Product Designer & Developer</p></div>
+    <div class="cs-meta-item"><p class="cs-meta-label">Year</p><p class="cs-meta-value">2025</p></div>
+    <div class="cs-meta-item"><p class="cs-meta-label">Platform</p><p class="cs-meta-value">Web (Browser)</p></div>
+    <div class="cs-meta-item"><p class="cs-meta-label">Live</p><p class="cs-meta-value"><a href="https://scklit.netlify.app" target="_blank" style="color:var(--text-primary);">scklit.netlify.app ↗</a></p></div>
+  </div>
+</div>
+
+<div class="cs-cover">
+  <div class="cs-cover-fill" style="background:#F0EAE0;">
+    <svg viewBox="0 0 1200 514" style="position:absolute;top:0;left:0;width:100%;height:100%;" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle cx="980" cy="100" r="320" fill="#38220A" opacity="0.05"/>
+      <circle cx="180" cy="430" r="200" fill="#38220A" opacity="0.04"/>
+      <!-- Tool tabs -->
+      <rect x="160" y="80" width="880" height="360" rx="16" fill="white" opacity="0.75"/>
+      <!-- Tab row -->
+      <rect x="180" y="100" width="160" height="36" rx="8" fill="#38220A" opacity="0.12"/>
+      <rect x="352" y="100" width="160" height="36" rx="8" fill="#38220A" opacity="0.05"/>
+      <rect x="524" y="100" width="160" height="36" rx="8" fill="#38220A" opacity="0.05"/>
+      <rect x="696" y="100" width="160" height="36" rx="8" fill="#38220A" opacity="0.05"/>
+      <rect x="180" y="108" width="80" height="10" rx="3" fill="#38220A" opacity="0.3"/>
+      <rect x="352" y="108" width="80" height="10" rx="3" fill="#38220A" opacity="0.15"/>
+      <!-- Drop zone -->
+      <rect x="180" y="150" width="460" height="220" rx="12" fill="#38220A" opacity="0.04" stroke="#38220A" stroke-width="1" stroke-opacity="0.12" stroke-dasharray="8 5"/>
+      <text x="410" y="268" text-anchor="middle" fill="#38220A" fill-opacity="0.2" font-size="14" font-family="sans-serif">Drop your image here</text>
+      <!-- Result preview -->
+      <rect x="660" y="150" width="360" height="220" rx="12" fill="#38220A" opacity="0.05"/>
+      <rect x="670" y="160" width="160" height="100" rx="8" fill="#38220A" opacity="0.07"/>
+      <rect x="842" y="160" width="168" height="100" rx="8" fill="#38220A" opacity="0.04"/>
+      <rect x="670" y="270" width="340" height="36" rx="18" fill="#38220A" opacity="0.12"/>
+      <!-- Features strip -->
+      <rect x="180" y="386" width="196" height="44" rx="8" fill="#38220A" opacity="0.06"/>
+      <rect x="392" y="386" width="196" height="44" rx="8" fill="#38220A" opacity="0.06"/>
+      <rect x="604" y="386" width="196" height="44" rx="8" fill="#38220A" opacity="0.06"/>
+      <rect x="816" y="386" width="196" height="44" rx="8" fill="#38220A" opacity="0.06"/>
+    </svg>
+  </div>
+</div>
+
+<div class="cs-content">
+
+  <div class="cs-section">
+    <p class="cs-section-tag">01 — Overview</p>
+    <h2 class="cs-h2">Professional image tools locked behind paywalls</h2>
+    <p class="cs-p">Background removal tools like remove.bg charge per image. Upscaling tools like Topaz require a desktop subscription. Format converters are buried in bloated software suites. For designers, content creators, and small business owners in emerging markets — where these costs are proportionally significant — the barrier to professional image output is real.</p>
+    <p class="cs-p">Scklit was built on a conviction: the four most common image editing tasks should be free, fast, and require nothing more than a browser and an internet connection.</p>
+    <div class="cs-callout">
+      <p>"Why should removing a background or upscaling a photo require a paid subscription or a software install? It shouldn't."</p>
+    </div>
+  </div>
+
+  <div class="cs-stats">
+    <div class="cs-stat-cell"><p class="cs-stat-num">4×</p><p class="cs-stat-label">Max image upscaling</p></div>
+    <div class="cs-stat-cell"><p class="cs-stat-num">50MB</p><p class="cs-stat-label">Max file size</p></div>
+    <div class="cs-stat-cell"><p class="cs-stat-num">0</p><p class="cs-stat-label">Watermarks, ever</p></div>
+  </div>
+
+  <div class="cs-section">
+    <p class="cs-section-tag">02 — Research</p>
+    <h2 class="cs-h2">Understanding who needs these tools most</h2>
+    <p class="cs-p">The target user is a solo creator, small business owner, or designer who needs professional-grade image output without the budget or learning curve of professional software. They're working on product photos, social media graphics, profile pictures, and marketing materials.</p>
+    <p class="cs-p">Research into existing tools revealed a consistent pattern: each tool exists in isolation. To remove a background, you go to one site. To upscale, another. To convert formats, a third. Each site has its own account wall, its own UI, its own pricing. The opportunity was consolidation — bringing the four most needed tools into one coherent experience.</p>
+    <p class="cs-p">The secondary design challenge was trust. Users are uploading personal images. The interface needed to explicitly communicate that files aren't stored or shared — making privacy messaging a first-class UI element, not fine print.</p>
+  </div>
+
+  <div class="cs-section">
+    <p class="cs-section-tag">03 — Design Process</p>
+    <h2 class="cs-h2">Designing the multi-tool experience</h2>
+    <div class="cs-steps">
+      <div class="cs-step">
+        <p class="cs-step-num">01</p>
+        <div><p class="cs-step-title">Tool taxonomy & tab navigation</p><p class="cs-step-desc">Organised the four tools (Remove Background, Upscale, Compress, Convert) as persistent tabs at the top of the tool section. Users switch context without leaving the page or losing their workflow.</p></div>
+      </div>
+      <div class="cs-step">
+        <p class="cs-step-num">02</p>
+        <div><p class="cs-step-title">Consistent drop zone pattern</p><p class="cs-step-desc">Every tool uses the same drag-and-drop zone pattern — reducing cognitive load across tools. Once you know how to use one, you know how to use all four.</p></div>
+      </div>
+      <div class="cs-step">
+        <p class="cs-step-num">03</p>
+        <div><p class="cs-step-title">Side-by-side preview</p><p class="cs-step-desc">Designed an original vs. result split-view for background removal and upscaling — letting users see the exact difference before committing to download.</p></div>
+      </div>
+      <div class="cs-step">
+        <p class="cs-step-num">04</p>
+        <div><p class="cs-step-title">Privacy as UI</p><p class="cs-step-desc">Rather than burying privacy assurances in a footer, the key messages ("Never stored on any server", "Deleted right after processing", "No account or tracking") are surfaced as feature bullets in the features section — making trust a designed element.</p></div>
+      </div>
+      <div class="cs-step">
+        <p class="cs-step-num">05</p>
+        <div><p class="cs-step-title">Visual system — minimal warm</p><p class="cs-step-desc">Chose a light, warm-neutral palette to feel approachable and professional — not cold-tech or cluttered. Accent tones reserved for interactive states and the active tool tab only.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cs-section">
+    <p class="cs-section-tag">04 — Key Screens</p>
+    <h2 class="cs-h2">Interface design</h2>
+    <div class="cs-screen" style="background:#fdfaf7;">
+      <svg viewBox="0 0 760 427" style="position:absolute;top:0;left:0;width:100%;height:100%;" aria-hidden="true">
+        <rect width="760" height="427" fill="#fdfaf7"/>
+        <!-- Nav -->
+        <rect x="0" y="0" width="760" height="52" fill="white"/>
+        <rect x="24" y="18" width="70" height="16" rx="3" fill="#38220A" opacity="0.35"/>
+        <rect x="540" y="18" width="40" height="16" rx="8" fill="#38220A" opacity="0.08"/>
+        <rect x="590" y="18" width="40" height="16" rx="8" fill="#38220A" opacity="0.08"/>
+        <rect x="650" y="14" width="90" height="24" rx="12" fill="#38220A" opacity="0.15"/>
+        <!-- Hero -->
+        <rect x="200" y="72" width="360" height="24" rx="4" fill="#38220A" opacity="0.2"/>
+        <rect x="180" y="106" width="400" height="14" rx="3" fill="#38220A" opacity="0.1"/>
+        <!-- Tool tabs -->
+        <rect x="24" y="140" width="712" height="200" rx="12" fill="white" opacity="0.9" stroke="#38220A" stroke-width="0.5" stroke-opacity="0.1"/>
+        <rect x="36" y="152" width="140" height="32" rx="8" fill="#38220A" opacity="0.12"/>
+        <rect x="188" y="152" width="140" height="32" rx="8" fill="#38220A" opacity="0.04"/>
+        <rect x="340" y="152" width="140" height="32" rx="8" fill="#38220A" opacity="0.04"/>
+        <rect x="492" y="152" width="140" height="32" rx="8" fill="#38220A" opacity="0.04"/>
+        <rect x="36" y="158" width="80" height="10" rx="3" fill="#38220A" opacity="0.3"/>
+        <!-- Drop zone -->
+        <rect x="36" y="198" width="340" height="126" rx="10" fill="#38220A" opacity="0.03" stroke="#38220A" stroke-width="1" stroke-opacity="0.1" stroke-dasharray="6 4"/>
+        <text x="206" y="265" text-anchor="middle" fill="#38220A" fill-opacity="0.18" font-size="11" font-family="sans-serif">Drop image here</text>
+        <!-- Result -->
+        <rect x="390" y="198" width="334" height="126" rx="10" fill="#38220A" opacity="0.04"/>
+        <rect x="400" y="208" width="148" height="96" rx="6" fill="#38220A" opacity="0.07"/>
+        <rect x="562" y="208" width="152" height="96" rx="6" fill="#38220A" opacity="0.04"/>
+        <!-- Features -->
+        <rect x="24" y="358" width="160" height="50" rx="8" fill="white"/>
+        <rect x="36" y="368" width="80" height="10" rx="3" fill="#38220A" opacity="0.2"/>
+        <rect x="36" y="384" width="120" height="8" rx="2" fill="#38220A" opacity="0.08"/>
+        <rect x="200" y="358" width="160" height="50" rx="8" fill="white"/>
+        <rect x="212" y="368" width="80" height="10" rx="3" fill="#38220A" opacity="0.2"/>
+        <rect x="212" y="384" width="120" height="8" rx="2" fill="#38220A" opacity="0.08"/>
+        <rect x="376" y="358" width="160" height="50" rx="8" fill="white"/>
+        <rect x="552" y="358" width="160" height="50" rx="8" fill="white"/>
+      </svg>
+      <p class="cs-screen-label" style="position:relative;z-index:1;color:var(--grey);">Main tool interface</p>
+    </div>
+    <div class="cs-screen" style="margin-top:1rem;background:#fdfaf7;">
+      <svg viewBox="0 0 760 427" style="position:absolute;top:0;left:0;width:100%;height:100%;" aria-hidden="true">
+        <rect width="760" height="427" fill="#fdfaf7"/>
+        <!-- Upscale tool active -->
+        <rect x="24" y="24" width="712" height="380" rx="12" fill="white" opacity="0.9" stroke="#38220A" stroke-width="0.5" stroke-opacity="0.1"/>
+        <rect x="36" y="36" width="140" height="32" rx="8" fill="#38220A" opacity="0.04"/>
+        <rect x="188" y="36" width="140" height="32" rx="8" fill="#38220A" opacity="0.12"/>
+        <rect x="200" y="42" width="80" height="10" rx="3" fill="#38220A" opacity="0.3"/>
+        <!-- Scale options -->
+        <rect x="36" y="82" width="80" height="30" rx="15" fill="#38220A" opacity="0.12"/>
+        <rect x="128" y="82" width="80" height="30" rx="15" fill="#38220A" opacity="0.05"/>
+        <rect x="220" y="82" width="80" height="30" rx="15" fill="#38220A" opacity="0.05"/>
+        <rect x="36" y="88" width="48" height="10" rx="3" fill="#38220A" opacity="0.3"/>
+        <!-- Drop zone with image loaded -->
+        <rect x="36" y="126" width="320" height="200" rx="10" fill="#38220A" opacity="0.06"/>
+        <rect x="46" y="136" width="300" height="180" rx="6" fill="#38220A" opacity="0.06"/>
+        <!-- Upscaled result -->
+        <rect x="372" y="126" width="348" height="200" rx="10" fill="#38220A" opacity="0.04"/>
+        <rect x="382" y="136" width="328" height="180" rx="6" fill="#38220A" opacity="0.07"/>
+        <!-- Download btn -->
+        <rect x="36" y="342" width="684" height="44" rx="22" fill="#38220A" opacity="0.15"/>
+        <rect x="280" y="358" width="200" height="12" rx="3" fill="#38220A" opacity="0.3"/>
+      </svg>
+      <p class="cs-screen-label" style="position:relative;z-index:1;color:var(--grey);">Upscale tool — result state</p>
+    </div>
+  </div>
+
+  <div class="cs-section">
+    <p class="cs-section-tag">05 — Outcomes</p>
+    <h2 class="cs-h2">What was delivered</h2>
+    <div class="cs-outcomes">
+      <div class="cs-outcome">
+        <p class="cs-outcome-title">4 tools, 1 coherent product</p>
+        <p class="cs-outcome-desc">Background removal (via remove.bg API), AI upscaling up to 4×, compression, and format conversion — all accessible from a single page without context-switching between websites.</p>
+      </div>
+      <div class="cs-outcome">
+        <p class="cs-outcome-title">No watermarks, no limits</p>
+        <p class="cs-outcome-desc">Every download is clean — no logo, no degradation, no credit system. A genuine free product, not a freemium funnel.</p>
+      </div>
+      <div class="cs-outcome">
+        <p class="cs-outcome-title">Privacy-first architecture</p>
+        <p class="cs-outcome-desc">Files are processed and deleted immediately — never stored. Privacy isn't just a policy; it's a design principle surfaced throughout the interface.</p>
+      </div>
+      <div class="cs-outcome">
+        <p class="cs-outcome-title">Consistent multi-tool UX</p>
+        <p class="cs-outcome-desc">Unified drop zone pattern and result-preview layout across all tools means zero learning curve when switching between them.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="cs-nav-strip">
+  <a href="case-julius.html" class="cs-nav-link">
+    <p class="cs-nav-dir">← Previous</p>
+    <p class="cs-nav-name">Julius to Canada</p>
+  </a>
+  <a href="index.html" class="cs-nav-link" style="text-align:right;">
+    <p class="cs-nav-dir">All work</p>
+    <p class="cs-nav-name">Back to portfolio</p>
+  </a>
+</div>
+
+<footer>
+  <p>© 2026 Iyinoluwa — Abeokuta, Nigeria</p>
+  <div class="footer-links"><a href="#">Behance</a><a href="#">LinkedIn</a><a href="#">Twitter</a></div>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(l => l.addEventListener('click', () => navLinks.classList.remove('open')));
+</script>
+</body>
+</html>

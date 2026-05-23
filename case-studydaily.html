@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Daily Case Study — Iyin.studio</title>
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="case-shared.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Iyin.studio</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html#work" class="active">Work</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Let's talk ↗</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="cs-hero">
+  <a href="index.html" class="cs-back">← Back to work</a>
+  <p class="cs-eyebrow">Mobile App · UI/UX Design · Productivity</p>
+  <h1 class="cs-title">Study Daily — Student Planner App</h1>
+  <p class="cs-sub">A focused productivity app built for students who struggle to stay consistent. Combines session planning, a Pomodoro timer, and habit tracking in a clean multi-screen mobile experience.</p>
+  <div class="cs-meta-bar">
+    <div class="cs-meta-item"><p class="cs-meta-label">Role</p><p class="cs-meta-value">Product Designer</p></div>
+    <div class="cs-meta-item"><p class="cs-meta-label">Year</p><p class="cs-meta-value">2024</p></div>
+    <div class="cs-meta-item"><p class="cs-meta-label">Platform</p><p class="cs-meta-value">Mobile (Web App)</p></div>
+    <div class="cs-meta-item"><p class="cs-meta-label">Live</p><p class="cs-meta-value"><a href="https://studydaily.lovable.app" target="_blank" style="color:var(--text-primary);">studydaily.lovable.app ↗</a></p></div>
+  </div>
+</div>
+
+<!-- Cover -->
+<div class="cs-cover">
+  <div class="cs-cover-fill" style="background:#E0E8F5;">
+    <svg viewBox="0 0 1200 514" style="position:absolute;top:0;left:0;width:100%;height:100%;" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle cx="900" cy="100" r="300" fill="#0F1A38" opacity="0.06"/>
+      <circle cx="200" cy="420" r="200" fill="#0F1A38" opacity="0.04"/>
+      <!-- Phone mockups -->
+      <rect x="280" y="60" width="180" height="360" rx="24" fill="white" opacity="0.7" filter="url(#sh)"/>
+      <rect x="490" y="30" width="200" height="400" rx="24" fill="white" opacity="0.9"/>
+      <rect x="710" y="60" width="180" height="360" rx="24" fill="white" opacity="0.7"/>
+      <!-- Screen content on center phone -->
+      <rect x="510" y="70" width="160" height="12" rx="3" fill="#0F1A38" opacity="0.15"/>
+      <rect x="510" y="92" width="120" height="8" rx="2" fill="#0F1A38" opacity="0.1"/>
+      <rect x="510" y="116" width="160" height="80" rx="8" fill="#3a1d8a" opacity="0.12"/>
+      <text x="590" y="164" text-anchor="middle" fill="#3a1d8a" font-size="28" font-family="sans-serif" font-weight="700" opacity="0.7">25:00</text>
+      <rect x="510" y="210" width="160" height="14" rx="3" fill="#0F1A38" opacity="0.1"/>
+      <rect x="510" y="234" width="160" height="40" rx="6" fill="#0F1A38" opacity="0.06"/>
+      <rect x="510" y="284" width="160" height="40" rx="6" fill="#0F1A38" opacity="0.06"/>
+      <rect x="510" y="334" width="160" height="40" rx="6" fill="#0F1A38" opacity="0.06"/>
+    </svg>
+  </div>
+</div>
+
+<div class="cs-content">
+
+  <div class="cs-section">
+    <p class="cs-section-tag">01 — Overview</p>
+    <h2 class="cs-h2">Why students lose the study battle</h2>
+    <p class="cs-p">Student productivity tools typically fall into two camps: simple timers with no structure, or overwhelming feature-heavy apps that require onboarding before you can start a single session. Neither maps to how students actually study — in short bursts, across subjects, often on a phone between classes.</p>
+    <p class="cs-p">Study Daily was designed as a focused companion app — not a system to manage your entire academic life, but a tool that helps you start a session, stay in it, and feel the progress.</p>
+    <div class="cs-callout">
+      <p>"Students don't need another productivity framework. They need something that removes the excuses to not start."</p>
+    </div>
+  </div>
+
+  <div class="cs-stats">
+    <div class="cs-stat-cell"><p class="cs-stat-num">4</p><p class="cs-stat-label">Core screens</p></div>
+    <div class="cs-stat-cell"><p class="cs-stat-num">2</p><p class="cs-stat-label">Theme modes (dark / light)</p></div>
+    <div class="cs-stat-cell"><p class="cs-stat-num">25 min</p><p class="cs-stat-label">Default Pomodoro interval</p></div>
+  </div>
+
+  <div class="cs-section">
+    <p class="cs-section-tag">02 — Research</p>
+    <h2 class="cs-h2">What students actually need</h2>
+    <p class="cs-p">The design was grounded in a clear user profile: second and third-year university students managing multiple courses, limited time blocks, and frequent context-switching. The core insight from research was that motivation often fails not at the planning stage but at the transition into a study session — the first five minutes.</p>
+    <p class="cs-p">Key requirements that emerged: a timer that starts in one tap, subject tagging so sessions feel purposeful, visible progress to fight the "I haven't done anything today" feeling, and a profile that makes the app feel personal, not generic.</p>
+  </div>
+
+  <div class="cs-section">
+    <p class="cs-section-tag">03 — Design Process</p>
+    <h2 class="cs-h2">Building the four-screen flow</h2>
+    <div class="cs-steps">
+      <div class="cs-step">
+        <p class="cs-step-num">01</p>
+        <div><p class="cs-step-title">Information architecture</p><p class="cs-step-desc">Defined 4 screens: Home (daily overview), Timer (active session), Schedule (subject planning), and Profile. Each screen owns one job — no overlap.</p></div>
+      </div>
+      <div class="cs-step">
+        <p class="cs-step-num">02</p>
+        <div><p class="cs-step-title">Typography & colour system</p><p class="cs-step-desc">Used Inter as the primary typeface — optimised for small screens with high legibility. Built a dual-mode colour system with a deep purple accent (#3a1d8a) for active/focus states.</p></div>
+      </div>
+      <div class="cs-step">
+        <p class="cs-step-num">03</p>
+        <div><p class="cs-step-title">Timer screen design</p><p class="cs-step-desc">Centred the Pomodoro timer as the visual hero — large, readable digits, a minimal progress ring, and a single play/pause action. Reduced all other UI to the minimum during active sessions.</p></div>
+      </div>
+      <div class="cs-step">
+        <p class="cs-step-num">04</p>
+        <div><p class="cs-step-title">Dark & light mode</p><p class="cs-step-desc">Both modes share the same layout and spacing — only surface and text tokens swap. Ensured contrast ratios met WCAG AA across both themes.</p></div>
+      </div>
+      <div class="cs-step">
+        <p class="cs-step-num">05</p>
+        <div><p class="cs-step-title">Editable profile</p><p class="cs-step-desc">Added a profile screen where users set their name, avatar, and study goals — giving the app a personal dimension that generic tools lack.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile screens -->
+  <div class="cs-section">
+    <p class="cs-section-tag">04 — Key Screens</p>
+    <h2 class="cs-h2">Screen designs</h2>
+    <div class="cs-screens-2">
+      <div class="cs-screen" style="background:#f8f7ff;">
+        <svg viewBox="0 0 300 534" style="position:absolute;top:0;left:0;width:100%;height:100%;" aria-hidden="true">
+          <rect width="300" height="534" fill="#f8f7ff"/>
+          <rect x="16" y="20" width="268" height="14" rx="3" fill="#3a1d8a" opacity="0.15"/>
+          <rect x="16" y="44" width="180" height="10" rx="3" fill="#3a1d8a" opacity="0.1"/>
+          <!-- Timer circle -->
+          <circle cx="150" cy="180" r="90" fill="none" stroke="#3a1d8a" stroke-width="6" opacity="0.1"/>
+          <circle cx="150" cy="180" r="90" fill="none" stroke="#3a1d8a" stroke-width="6" stroke-dasharray="420 565" stroke-linecap="round" opacity="0.6" transform="rotate(-90 150 180)"/>
+          <text x="150" y="173" text-anchor="middle" fill="#3a1d8a" font-size="36" font-family="sans-serif" font-weight="700">25:00</text>
+          <text x="150" y="196" text-anchor="middle" fill="#3a1d8a" font-size="10" font-family="sans-serif" opacity="0.5">FOCUS</text>
+          <!-- Play button -->
+          <circle cx="150" cy="310" r="28" fill="#3a1d8a" opacity="0.9"/>
+          <polygon points="145,302 145,318 161,310" fill="white"/>
+          <rect x="16" y="360" width="268" height="48" rx="10" fill="#3a1d8a" opacity="0.06"/>
+          <rect x="16" y="418" width="268" height="48" rx="10" fill="#3a1d8a" opacity="0.06"/>
+          <rect x="16" y="476" width="268" height="48" rx="10" fill="#3a1d8a" opacity="0.06"/>
+        </svg>
+        <p class="cs-screen-label" style="position:relative;z-index:1;color:var(--grey);">Timer — light mode</p>
+      </div>
+      <div class="cs-screen" style="background:#010C28;">
+        <svg viewBox="0 0 300 534" style="position:absolute;top:0;left:0;width:100%;height:100%;" aria-hidden="true">
+          <rect width="300" height="534" fill="#010C28"/>
+          <rect x="16" y="20" width="268" height="14" rx="3" fill="white" opacity="0.15"/>
+          <rect x="16" y="44" width="180" height="10" rx="3" fill="white" opacity="0.08"/>
+          <circle cx="150" cy="180" r="90" fill="none" stroke="white" stroke-width="6" opacity="0.07"/>
+          <circle cx="150" cy="180" r="90" fill="none" stroke="#1746EA" stroke-width="6" stroke-dasharray="420 565" stroke-linecap="round" transform="rotate(-90 150 180)"/>
+          <text x="150" y="173" text-anchor="middle" fill="white" font-size="36" font-family="sans-serif" font-weight="700">25:00</text>
+          <text x="150" y="196" text-anchor="middle" fill="white" font-size="10" font-family="sans-serif" opacity="0.4">FOCUS</text>
+          <circle cx="150" cy="310" r="28" fill="#1746EA"/>
+          <polygon points="145,302 145,318 161,310" fill="white"/>
+          <rect x="16" y="360" width="268" height="48" rx="10" fill="white" opacity="0.06"/>
+          <rect x="16" y="418" width="268" height="48" rx="10" fill="white" opacity="0.06"/>
+          <rect x="16" y="476" width="268" height="48" rx="10" fill="white" opacity="0.06"/>
+        </svg>
+        <p class="cs-screen-label" style="position:relative;z-index:1;">Timer — dark mode</p>
+      </div>
+      <div class="cs-screen" style="background:#f8f7ff;">
+        <svg viewBox="0 0 300 534" style="position:absolute;top:0;left:0;width:100%;height:100%;" aria-hidden="true">
+          <rect width="300" height="534" fill="#f8f7ff"/>
+          <rect x="16" y="20" width="160" height="14" rx="3" fill="#3a1d8a" opacity="0.2"/>
+          <rect x="16" y="44" width="200" height="10" rx="3" fill="#3a1d8a" opacity="0.1"/>
+          <!-- Schedule items -->
+          <rect x="16" y="70" width="268" height="60" rx="10" fill="#3a1d8a" opacity="0.08"/>
+          <rect x="28" y="83" width="80" height="8" rx="2" fill="#3a1d8a" opacity="0.3"/>
+          <rect x="28" y="99" width="120" height="8" rx="2" fill="#3a1d8a" opacity="0.15"/>
+          <rect x="244" y="85" width="28" height="28" rx="6" fill="#3a1d8a" opacity="0.15"/>
+          <rect x="16" y="140" width="268" height="60" rx="10" fill="#3a1d8a" opacity="0.05"/>
+          <rect x="28" y="153" width="80" height="8" rx="2" fill="#3a1d8a" opacity="0.2"/>
+          <rect x="28" y="169" width="140" height="8" rx="2" fill="#3a1d8a" opacity="0.1"/>
+          <rect x="16" y="210" width="268" height="60" rx="10" fill="#3a1d8a" opacity="0.05"/>
+          <rect x="28" y="223" width="100" height="8" rx="2" fill="#3a1d8a" opacity="0.2"/>
+          <rect x="28" y="239" width="110" height="8" rx="2" fill="#3a1d8a" opacity="0.1"/>
+          <rect x="16" y="290" width="268" height="60" rx="10" fill="#3a1d8a" opacity="0.05"/>
+          <!-- Profile preview -->
+          <circle cx="150" cy="430" r="40" fill="#3a1d8a" opacity="0.1"/>
+          <rect x="100" y="478" width="100" height="10" rx="3" fill="#3a1d8a" opacity="0.2"/>
+          <rect x="110" y="498" width="80" height="8" rx="3" fill="#3a1d8a" opacity="0.1"/>
+        </svg>
+        <p class="cs-screen-label" style="position:relative;z-index:1;color:var(--grey);">Schedule screen</p>
+      </div>
+      <div class="cs-screen" style="background:#010C28;">
+        <svg viewBox="0 0 300 534" style="position:absolute;top:0;left:0;width:100%;height:100%;" aria-hidden="true">
+          <rect width="300" height="534" fill="#010C28"/>
+          <rect x="16" y="20" width="160" height="14" rx="3" fill="white" opacity="0.2"/>
+          <rect x="16" y="44" width="200" height="10" rx="3" fill="white" opacity="0.08"/>
+          <circle cx="150" cy="130" r="50" fill="#1746EA" opacity="0.15"/>
+          <circle cx="150" cy="130" r="35" fill="#1746EA" opacity="0.2"/>
+          <rect x="100" y="192" width="100" height="12" rx="3" fill="white" opacity="0.4"/>
+          <rect x="110" y="214" width="80" height="8" rx="3" fill="white" opacity="0.15"/>
+          <rect x="16" y="240" width="268" height="1" fill="white" opacity="0.06"/>
+          <rect x="16" y="258" width="268" height="48" rx="10" fill="white" opacity="0.05"/>
+          <rect x="28" y="271" width="80" height="8" rx="2" fill="white" opacity="0.2"/>
+          <rect x="28" y="287" width="120" height="8" rx="2" fill="white" opacity="0.08"/>
+          <rect x="16" y="316" width="268" height="48" rx="10" fill="white" opacity="0.05"/>
+          <rect x="28" y="329" width="60" height="8" rx="2" fill="white" opacity="0.2"/>
+          <rect x="16" y="374" width="268" height="48" rx="10" fill="white" opacity="0.05"/>
+          <rect x="28" y="387" width="100" height="8" rx="2" fill="white" opacity="0.2"/>
+          <rect x="16" y="440" width="268" height="44" rx="22" fill="#1746EA" opacity="0.3"/>
+          <rect x="90" y="457" width="120" height="10" rx="3" fill="white" opacity="0.5"/>
+        </svg>
+        <p class="cs-screen-label" style="position:relative;z-index:1;">Profile — dark mode</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="cs-section">
+    <p class="cs-section-tag">05 — Outcomes</p>
+    <h2 class="cs-h2">What was delivered</h2>
+    <div class="cs-outcomes">
+      <div class="cs-outcome">
+        <p class="cs-outcome-title">Complete 4-screen app</p>
+        <p class="cs-outcome-desc">Home, Timer, Schedule, and Profile screens — all connected, each with a distinct purpose and clear navigation between them.</p>
+      </div>
+      <div class="cs-outcome">
+        <p class="cs-outcome-title">Pomodoro-first design</p>
+        <p class="cs-outcome-desc">The 25-minute focus timer is the hero of the experience — designed to be started with one tap and clearly communicates active/break states.</p>
+      </div>
+      <div class="cs-outcome">
+        <p class="cs-outcome-title">Dual theme system</p>
+        <p class="cs-outcome-desc">Full dark and light mode with a consistent token system — not just a colour inversion, but a considered adaptation of surfaces and emphasis.</p>
+      </div>
+      <div class="cs-outcome">
+        <p class="cs-outcome-title">Personalised experience</p>
+        <p class="cs-outcome-desc">Editable profile with name and study goal settings, making the app feel individual rather than generic.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="cs-nav-strip">
+  <a href="case-xtractr.html" class="cs-nav-link">
+    <p class="cs-nav-dir">← Previous</p>
+    <p class="cs-nav-name">Xtractr Web App</p>
+  </a>
+  <a href="case-julius.html" class="cs-nav-link" style="text-align:right;">
+    <p class="cs-nav-dir">Next →</p>
+    <p class="cs-nav-name">Julius to Canada</p>
+  </a>
+</div>
+
+<footer>
+  <p>© 2026 Iyinoluwa — Abeokuta, Nigeria</p>
+  <div class="footer-links"><a href="#">Behance</a><a href="#">LinkedIn</a><a href="#">Twitter</a></div>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(l => l.addEventListener('click', () => navLinks.classList.remove('open')));
+</script>
+</body>
+</html>

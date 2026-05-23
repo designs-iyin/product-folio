@@ -1,0 +1,184 @@
+/* Case study page styles — extends shared.css */
+.cs-hero {
+  padding: 4rem 2.5rem 3.5rem;
+  border-bottom: 1px solid var(--border);
+  max-width: 860px;
+}
+.cs-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--grey);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  margin-bottom: 2rem;
+  transition: color 0.18s;
+}
+.cs-back:hover { color: var(--blue); }
+.cs-eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--blue);
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+.cs-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+.cs-sub {
+  font-size: 1.0625rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 560px;
+}
+.cs-meta-bar {
+  display: flex;
+  gap: 0;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.cs-meta-item {
+  flex: 1;
+  padding-right: 2rem;
+  border-right: 1px solid var(--border);
+  margin-right: 2rem;
+}
+.cs-meta-item:last-child { border-right: none; margin-right: 0; padding-right: 0; }
+.cs-meta-label { font-size: 0.6875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--grey); margin-bottom: 0.375rem; }
+.cs-meta-value { font-size: 0.9375rem; font-weight: 600; color: var(--text-primary); }
+.cs-meta-value a { color: var(--blue); text-decoration: none; }
+.cs-meta-value a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Cover image */
+.cs-cover {
+  width: 100%;
+  aspect-ratio: 21/9;
+  overflow: hidden;
+  position: relative;
+}
+.cs-cover-fill {
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+}
+
+/* Content */
+.cs-content { padding: 4rem 2.5rem; max-width: 760px; }
+.cs-section { margin-bottom: 3.5rem; }
+.cs-section-tag {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: var(--blue);
+  margin-bottom: 1.125rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.cs-section-tag::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+.cs-h2 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.03em; color: var(--text-primary); margin-bottom: 1rem; line-height: 1.2; }
+.cs-p { font-size: 1rem; font-weight: 400; color: var(--text-secondary); line-height: 1.75; margin-bottom: 1rem; }
+.cs-p:last-child { margin-bottom: 0; }
+
+/* Callout */
+.cs-callout {
+  background: #EEF2FF;
+  border-left: 3px solid var(--blue);
+  border-radius: 0 8px 8px 0;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+.cs-callout p { font-size: 0.9375rem; font-weight: 500; color: var(--navy); line-height: 1.6; margin: 0; }
+
+/* Stats row */
+.cs-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 2rem 0;
+}
+.cs-stat-cell { background: var(--surface); padding: 1.5rem 1.75rem; }
+.cs-stat-num { font-size: 2rem; font-weight: 700; letter-spacing: -0.04em; color: var(--blue); }
+.cs-stat-label { font-size: 0.75rem; font-weight: 500; color: var(--grey); margin-top: 0.25rem; }
+
+/* Process steps */
+.cs-steps { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; margin: 1.5rem 0; }
+.cs-step { background: var(--surface); padding: 1.5rem 1.75rem; display: grid; grid-template-columns: 2rem 1fr; gap: 1.25rem; align-items: start; }
+.cs-step-num { font-size: 0.75rem; font-weight: 700; color: var(--blue); padding-top: 0.125rem; }
+.cs-step-title { font-size: 0.9375rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.375rem; }
+.cs-step-desc { font-size: 0.875rem; font-weight: 400; color: var(--text-secondary); line-height: 1.6; }
+
+/* Screen mockup placeholder */
+.cs-screen {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  margin: 1.5rem 0;
+  aspect-ratio: 16/9;
+  position: relative;
+  background: var(--grey-faint);
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column; gap: 0.5rem;
+}
+.cs-screen-label { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); }
+.cs-screen-dark { background: #010C28; }
+.cs-screen-dark .cs-screen-label { color: rgba(255,255,255,0.3); }
+
+/* Two-col screens */
+.cs-screens-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.5rem 0; }
+.cs-screens-2 .cs-screen { margin: 0; aspect-ratio: 9/16; }
+
+/* Outcomes */
+.cs-outcomes { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.5rem 0; }
+.cs-outcome {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.375rem 1.5rem;
+  border-top: 2px solid var(--blue);
+}
+.cs-outcome-title { font-size: 0.875rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.375rem; }
+.cs-outcome-desc { font-size: 0.8125rem; font-weight: 400; color: var(--text-secondary); line-height: 1.55; }
+
+/* Nav between case studies */
+.cs-nav-strip {
+  border-top: 1px solid var(--border);
+  padding: 2rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--surface);
+}
+.cs-nav-link { text-decoration: none; }
+.cs-nav-dir { font-size: 0.6875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--grey); margin-bottom: 0.25rem; }
+.cs-nav-name { font-size: 0.9375rem; font-weight: 700; color: var(--text-primary); transition: color 0.18s; }
+.cs-nav-link:hover .cs-nav-name { color: var(--blue); }
+
+@media (max-width: 768px) {
+  .cs-hero { padding: 2.5rem 1.25rem 2.5rem; }
+  .cs-title { font-size: 2rem; }
+  .cs-meta-bar { flex-wrap: wrap; gap: 1.25rem; }
+  .cs-meta-item { border-right: none; margin-right: 0; padding-right: 0; flex: 0 0 calc(50% - 0.625rem); }
+  .cs-content { padding: 2.5rem 1.25rem; }
+  .cs-stats { grid-template-columns: 1fr 1fr; }
+  .cs-screens-2 { grid-template-columns: 1fr; }
+  .cs-screens-2 .cs-screen { aspect-ratio: 9/16; }
+  .cs-outcomes { grid-template-columns: 1fr; }
+  .cs-nav-strip { padding: 1.5rem 1.25rem; flex-direction: column; gap: 1.25rem; align-items: flex-start; }
+}
